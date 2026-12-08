@@ -1,0 +1,17 @@
+{
+  "name": "fixpath-smart-troubleshooting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FixPath Smart Guided Troubleshooting Engine — Samsung PRISM Generative AI Hackathon 2026–27.",
+  "engines": {"node": ">=18"},
+  "scripts": {
+    "start": "node sgte/server/index.js",
+    "test": "node sgte/scripts/test.js",
+    "build:cache": "node sgte/scripts/build-cache.js",
+    "batch": "node sgte/scripts/run-batch.js --paraphrase",
+    "validate": "node sgte/scripts/validate.js",
+    "bench": "node sgte/scripts/bench.js 10",
+    "metrics": "node sgte/scripts/metrics.js",
+    "verify": "npm test && npm run build:cache && npm run batch && npm run validate && npm run bench && npm run metrics"
+  }
+}
